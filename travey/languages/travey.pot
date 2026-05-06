@@ -1,0 +1,545 @@
+# Copyright (C) 2026 Jegstudio
+# This file is distributed under the GNU General Public License v3 or later..
+msgid ""
+msgstr ""
+"Project-Id-Version: Travey 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/travey-6cnwIk46nNBP\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-04-28T03:34:07+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.10.0\n"
+"X-Domain: travey\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/class/class-init.php:2466
+msgid "Travey"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://gutenverse.com/themes/travey/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+#: inc/class/class-init.php:2467
+msgid "Travey is a Tour & Travel Agency WordPress Block Theme designed for businesses that want to create a modern and engaging travel website. Built with full site editing and powered by Gutenverse, this theme provides a flexible and visually appealing platform to showcase destinations, tour packages, and travel experiences with a clean and professional layout. Whether you manage a travel agency, tour operator, or booking service, Travey helps you present your offerings clearly and attractively. It is ideal for travel consultants, tour guides, adventure organizers, holiday planners, and destination management companies looking to grow their online presence. With responsive layouts, customizable block patterns, and well-structured pages, you can easily highlight itineraries, pricing, customer reviews, and booking details. Optimized for performance and usability, Travey enables you to build a professional website that reflects your brand and expertise in the Tour & Travel Agency space. If you need a flexible and scalable solution, Travey is a reliable Tour & Travel Agency WordPress theme to expand your travel business online."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Jegstudio"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://gutenverse.com"
+msgstr ""
+
+#: inc/class/class-block-patterns.php:57
+msgid "Travey Core Patterns"
+msgstr ""
+
+#: inc/class/class-block-patterns.php:61
+msgid "Travey Gutenverse Patterns"
+msgstr ""
+
+#: inc/class/class-block-patterns.php:62
+msgid "Travey Gutenverse PRO Patterns"
+msgstr ""
+
+#: inc/class/class-init.php:2468
+msgid "Plugin Requirement"
+msgstr ""
+
+#: inc/class/class-init.php:2469
+msgid "This theme require some plugins. Please make sure all the plugin below are installed and activated."
+msgstr ""
+
+#: inc/class/class-init.php:2475
+msgid "Install Gutenverse Plugin"
+msgstr ""
+
+#: inc/class/class-init.php:2476
+msgid "Activate Gutenverse Plugin"
+msgstr ""
+
+#: inc/class/class-init.php:2477
+msgid "Gutenverse Plugin Installed"
+msgstr ""
+
+#: inc/class/class-init.php:2491
+#: inc/class/class-plugin-notice.php:90
+msgid "Gutenverse"
+msgstr ""
+
+#: inc/class/class-init.php:2492
+#: inc/class/class-plugin-notice.php:91
+msgid "GUTENVERSE – GUTENBERG BLOCKS AND WEBSITE BUILDER FOR SITE EDITOR, TEMPLATE LIBRARY, POPUP BUILDER, ADVANCED ANIMATION EFFECTS, COMPLETE FEATURE ECOSYSTEM, 45+ FREE USER-FRIENDLY BLOCKS"
+msgstr ""
+
+#: inc/class/class-init.php:2505
+#: inc/class/class-plugin-notice.php:104
+msgid "Gutenverse Form"
+msgstr ""
+
+#: inc/class/class-init.php:2506
+#: inc/class/class-plugin-notice.php:105
+msgid "GUTENVERSE FORM – FORM BUILDER FOR GUTENBERG BLOCK EDITOR, MULTI-STEP FORMS, CONDITIONAL LOGIC, PAYMENT, CALCULATION, 15+ FREE USER-FRIENDLY FORM BLOCKS"
+msgstr ""
+
+#: inc/class/class-init.php:2518
+#: inc/class/class-plugin-notice.php:117
+msgid "Gutenverse Companion"
+msgstr ""
+
+#: inc/class/class-init.php:2519
+#: inc/class/class-plugin-notice.php:118
+msgid "A companion plugin designed specifically to enhance and extend the functionality of Gutenverse base themes. This plugin integrates seamlessly with the base themes, providing additional features, customization options, and advanced tools to optimize the overall user experience and streamline the development process."
+msgstr ""
+
+#: inc/class/class-init.php:2545
+msgid "Travey PRO"
+msgstr ""
+
+#: inc/class/class-init.php:2608
+msgid "You don't have any demo activated"
+msgstr ""
+
+#: inc/class/class-init.php:2676
+#: inc/class/class-init.php:2678
+#: inc/class/class-init.php:2679
+msgid "unknown"
+msgstr ""
+
+#: inc/class/class-init.php:2681
+msgid "by"
+msgstr ""
+
+#: inc/class/class-init.php:2703
+#: inc/class/class-init.php:2704
+msgid "Travey Dashboard"
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:347
+msgid "Installing..."
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:387
+msgid "Install Failed, Try Again"
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:401
+msgid "Thank you For Installing Travey Theme"
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:403
+msgid "Unlock the full potential of your website with the recommended plugins."
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:405
+msgid "Activate it to explore exclusive extensions, ready-to-use demo templates, and powerful features that make building your site easier and more enjoyable."
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:409
+msgid "Install Recommended Plugins"
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:413
+msgid "Don\\'t refresh the page when installing recommended plugins"
+msgstr ""
+
+#: inc/patterns/travey-core-404-section.php:6
+msgid "Core 404"
+msgstr ""
+
+#: inc/patterns/travey-core-archive-section.php:6
+msgid "Archive Section"
+msgstr ""
+
+#: inc/patterns/travey-core-footer.php:6
+msgid "Core Footer"
+msgstr ""
+
+#: inc/patterns/travey-core-header.php:6
+msgid "Core Header"
+msgstr ""
+
+#: inc/patterns/travey-core-home-section-1.php:6
+msgid "Core Home Section 1"
+msgstr ""
+
+#: inc/patterns/travey-core-home-section-2.php:6
+msgid "Core Home Section 2"
+msgstr ""
+
+#: inc/patterns/travey-core-home-section-3.php:6
+msgid "Core Home Section 3"
+msgstr ""
+
+#: inc/patterns/travey-core-home-section-4.php:6
+msgid "Core Home Section 4"
+msgstr ""
+
+#: inc/patterns/travey-core-home-section-5.php:6
+msgid "Core Home Section 5"
+msgstr ""
+
+#: inc/patterns/travey-core-index-section.php:6
+msgid "Core Index Hero"
+msgstr ""
+
+#: inc/patterns/travey-core-page-section.php:6
+msgid "Core Page Hero"
+msgstr ""
+
+#: inc/patterns/travey-core-search-section.php:6
+msgid "Core Search Hero"
+msgstr ""
+
+#: inc/patterns/travey-core-single-section.php:6
+msgid "Core Single Hero"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-404-hero.php:6
+msgid "Gutenverse 404 Hero"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-archive-hero.php:6
+msgid "Gutenverse Archive Hero"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-footer.php:6
+msgid "Gutenverse Footer"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-header.php:6
+msgid "Gutenverse Header"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-home-hero.php:6
+msgid "Gutenverse Home Hero"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-home-section-1.php:6
+msgid "Gutenverse Home Section 1"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-home-section-2.php:6
+msgid "Gutenverse Home Section 2"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-home-section-5.php:6
+msgid "Gutenverse Home Section 5"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-home-section-6.php:6
+msgid "Gutenverse Home Section 6"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-home-section-8.php:6
+msgid "Gutenverse Home Section 8"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-home-section-9.php:6
+msgid "Gutenverse Home Section 9"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-home-section-11.php:6
+msgid "Gutenverse Home Section 11"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-index-hero.php:6
+msgid "Gutenverse Index Hero"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-page-hero.php:6
+msgid "Gutenverse Page Hero"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-search-hero.php:6
+msgid "Gutenverse Search Hero"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-single-post-hero.php:6
+msgid "Gutenverse Single Post Hero"
+msgstr ""
+
+#: inc/patterns/travey-gutenverse-single-post-section-1.php:6
+msgid "Gutenverse Single Post Section 1"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank canvas"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Full Width"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Primary (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Third (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Forth (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Fifth (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Sixth (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Seventh (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Eighth (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ninth (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Tenth (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Eleventh (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text Tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text Placeholder"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent Hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border Input"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background Tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Heading Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Text Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Text Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Text Tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Accent Hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Accent Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Background Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Background Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Background Tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Border Input"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Border Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Text Placeholder"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Heading Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Black"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Lato"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Heebo"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XX LARGE"
+msgstr ""

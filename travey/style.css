@@ -1,0 +1,24 @@
+/*
+Theme Name: Travey
+Description: Travey is a Tour & Travel Agency WordPress Block Theme designed for businesses that want to create a modern and engaging travel website. Built with full site editing and powered by Gutenverse, this theme provides a flexible and visually appealing platform to showcase destinations, tour packages, and travel experiences with a clean and professional layout. Whether you manage a travel agency, tour operator, or booking service, Travey helps you present your offerings clearly and attractively. It is ideal for travel consultants, tour guides, adventure organizers, holiday planners, and destination management companies looking to grow their online presence. With responsive layouts, customizable block patterns, and well-structured pages, you can easily highlight itineraries, pricing, customer reviews, and booking details. Optimized for performance and usability, Travey enables you to build a professional website that reflects your brand and expertise in the Tour & Travel Agency space. If you need a flexible and scalable solution, Travey is a reliable Tour & Travel Agency WordPress theme to expand your travel business online.
+Author: Jegstudio
+Author URI: https://gutenverse.com
+Theme URI: https://gutenverse.com/themes/travey/
+Version: 1.1.0
+Stable tag: 1.1.0
+Requires at least: 6.5
+Tested up to: 6.9
+Requires PHP: 7.4
+License: GNU General Public License v3 or later.
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: travey
+Domain Path: /languages
+Tags: one-column,block-patterns,custom-colors,custom-logo,custom-menu,editor-style,featured-images,full-site-editing,translation-ready
+Copyright: © Jegstudio. All rights reserved.
+*/
+
+
+
+.editor-styles-wrapper .block-editor-block-list__layout.is-root-container > .block-library-block__reusable-block-container {
+    max-width: 100%;
+}
